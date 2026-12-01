@@ -1,0 +1,14 @@
+r/r 3:	ECLIPSELAP  (Volume Label Entry)
+d/d 5:	.fseventsd
++ r/r 23:	fseventsd-uuid
++ r/r 26:	00000000000feade
++ r/r 29:	00000000000feadf
+r/r 6:	readme.txt
+r/r * 9:	backup_keys.zip
+r/r * 12:	._backup_keys.zip
+r/r 15:	vacation_photo.jpg
+r/r * 18:	wire_manifest.txt
+v/v 1290035:	$MBR
+v/v 1290036:	$FAT1
+v/v 1290037:	$FAT2
+V/V 1290038:	$OrphanFiles

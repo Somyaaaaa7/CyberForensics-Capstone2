@@ -1,0 +1,4 @@
+Original_Filename,Inode,Recovered_Path,SHA256_Hash,Timestamp,Forensic_Status,Recovered_By
+backup_keys.zip,9,recovered_files/recovered_backup_keys.zip,a324be293948f6292fcb5d510eccb648767c1209674e057de7013feb44b7fe55,2026-12-01,Deleted/Recovered,SleuthKit icat
+wire_manifest.txt,18,recovered_files/recovered_wire_manifest.txt,03aefedacf0f99d22586ac995aedca81edcafb9263cef2e9e02e33d47bebded2,2019-01-01 (Timestomped),Deleted/Recovered,SleuthKit icat
+vacation_photo.jpg,15,evidence/laptop_suspect.dmg,bd0818163880bd096aca1226ef3e36181c1cf9678594aa05e8bf68b4f78593d2,2026-12-01,Renamed/Masqueraded,Magic-Byte Audit
